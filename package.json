@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-cookie-flags-auditor",
+  "version": "1.0.0",
+  "description": "Audits HTTP `Set-Cookie` headers for `Secure`, `HttpOnly`, `SameSite`, and `__Host-` rules.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
